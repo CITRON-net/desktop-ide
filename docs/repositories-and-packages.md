@@ -1,6 +1,6 @@
 # Repositories and shared TypeScript packages
 
-On 7 December 2026, [CITRON-net](https://github.com/CITRON-net) listed the five repositories below. The three product repositories had no application code. Older handbook links to `CITRON-net/ide` resolve to `desktop-ide`.
+On 7 December 2026, [Klisson-net](https://github.com/Klisson-net) listed the five repositories below. The three product repositories had no application code. Older handbook links to `Klisson-net/ide` resolve to `desktop-ide`.
 
 An **owner** is the repository whose maintainers review a component and its compatibility fixtures. The source homes for future code are proposed for founder review.
 
@@ -8,11 +8,11 @@ An **owner** is the repository whose maintainers review a component and its comp
 
 | Repository | Owns | Dependency direction |
 | --- | --- | --- |
-| [desktop-ide](https://github.com/CITRON-net/desktop-ide) | Desktop app assembly, TypeScript bridge and Rust host for folders, sandbox runs and trusted native tools. | The app consumes the shared workspace and supplies desktop adapters. Only its bridge speaks to the Rust host. |
-| [website_ide](https://github.com/CITRON-net/website_ide) | Browser IDE and notebook workspace, browser storage and worker adapters. Proposed source home for the portable IDE packages below. | The browser app composes shared packages with its own adapters. Each adapter implements a portable interface. |
-| [website_courses](https://github.com/CITRON-net/website_courses) | Academy content, exercise definitions, translations and map assets. Proposed home for Academy contracts and the public site. | The Academy exercise view consumes the shared editor. IDEs consume versioned Academy content through its contracts. Public pages link to the IDE. |
-| [project-info](https://github.com/CITRON-net/project-info) | Product decisions, engineering direction and the cross-project backlog. | Implementation repositories reference the handbook during development. It has no runtime dependencies. |
-| [.github](https://github.com/CITRON-net/.github) | Organization profile and project navigation. | Links readers to the handbook and product repositories. It has no runtime dependencies. |
+| [desktop-ide](https://github.com/Klisson-net/desktop-ide) | Desktop app assembly, TypeScript bridge and Rust host for folders, sandbox runs and trusted native tools. | The app consumes the shared workspace and supplies desktop adapters. Only its bridge speaks to the Rust host. |
+| [website_ide](https://github.com/Klisson-net/website_ide) | Browser IDE and notebook workspace, browser storage and worker adapters. Proposed source home for the portable IDE packages below. | The browser app composes shared packages with its own adapters. Each adapter implements a portable interface. |
+| [website_courses](https://github.com/Klisson-net/website_courses) | Academy content, exercise definitions, translations and map assets. Proposed home for Academy contracts and the public site. | The Academy exercise view consumes the shared editor. IDEs consume versioned Academy content through its contracts. Public pages link to the IDE. |
+| [project-info](https://github.com/Klisson-net/project-info) | Product decisions, engineering direction and the cross-project backlog. | Implementation repositories reference the handbook during development. It has no runtime dependencies. |
+| [.github](https://github.com/Klisson-net/.github) | Organization profile and project navigation. | Links readers to the handbook and product repositories. It has no runtime dependencies. |
 
 Keeping portable IDE code in one source home lets an editor fix reach desktop, browser and exercises. Each client imports the packages it uses and supplies its own host adapters. A desktop build should be able to consume the editor without building the browser application.
 
@@ -37,4 +37,4 @@ An application composes these packages. Core, compiler/runtime and storage contr
 - **Ownership.** Review the proposed homes for portable IDE code, Academy contracts and the public site. A new diagnostic field belongs in core, a translated lesson in `website_courses`, and a Windows folder picker in `desktop-ide`.
 - **Reuse.** F-11 should demonstrate that separate consumers can use the same versioned package and fixtures from a clean checkout. F-04 covers workspace layout and toolchain pins. This map can be reviewed before either decision.
 
-[Technology stack and shared-source guidance](https://github.com/CITRON-net/project-info/blob/main/docs/technology-stack.md#website-routing-and-shared-source) · [Foundation tasks and acceptance criteria](https://github.com/CITRON-net/project-info/blob/main/TODO.md#0-project-foundations-and-engineering-gates)
+[Technology stack and shared-source guidance](https://github.com/Klisson-net/project-info/blob/main/docs/technology-stack.md#website-routing-and-shared-source) · [Foundation tasks and acceptance criteria](https://github.com/Klisson-net/project-info/blob/main/TODO.md#0-project-foundations-and-engineering-gates)
