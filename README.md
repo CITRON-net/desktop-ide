@@ -1,6 +1,6 @@
 # Klisson Desktop IDE
 
-Klisson is building a free, local-first C and C++ workspace. On desktop, the plan is to open a project folder, edit with the same controls as the browser IDE, and run in a classroom sandbox or with a native toolchain the user explicitly trusts.
+Klisson (pronounced "K-Li-SSON") is building a free, local-first C and C++ workspace. On desktop, the plan is to open a project folder, edit with the same controls as the browser IDE, and run in a classroom sandbox or with a native toolchain the user explicitly trusts.
 
 **Current stage — architecture review (F-01).** This repository contains the design for the desktop integration. The first runnable shell is a later milestone.
 
