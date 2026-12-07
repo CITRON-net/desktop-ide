@@ -30,7 +30,7 @@ These are logical TypeScript boundaries. Each row lists the other Citron package
 | Editor | `website_ide` | Reusable editor, terminal views and workspace interaction for projects, notebook cells and exercises. The app supplies execution and storage. | Core, compiler and runtime, storage, UI, i18n |
 | Academy contracts | `website_courses` | Lesson, exercise, dataset and progress schemas keyed by stable IDs. Content authors and IDE clients use the same definitions. | Core |
 
-An application composes these packages. Core, compiler/runtime and storage contracts must be usable without a DOM, Node.js or a native SDK. The editor and UI may use browser rendering APIs. Shared packages never import an application or a host adapter. The browser compiler, WASI worker and OPFS/IndexedDB implementations belong to browser adapters.
+An application composes these packages. Core, compiler/runtime and storage contracts must be usable without a DOM, Node.js or a native SDK. The editor and UI may use browser rendering APIs. Shared packages never import an application or a host adapter. The browser compiler, WASI worker and OPFS/IndexedDB implementations belong to browser adapters. The [desktop host guide](desktop-host.md) covers the corresponding desktop adapters.
 
 ## Review before implementation
 
